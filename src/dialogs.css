@@ -1,0 +1,16 @@
+.dialog-body>.toolbar{margin-inline:0;height:44px}
+.dialog-body>.toolbar .tabs button{font-size:1rem}
+.dialog-body>.toolbar+.prose{margin-top:4px}
+#print-target{display:none}
+.toast{position:fixed;bottom:calc(var(--bottom) + 18px);left:50%;transform:translateX(-50%);background:#21423c;color:#dcfff4;border:1px solid #5aad98;border-radius:6px;padding:12px 17px;max-width:min(640px,94vw);z-index:14;box-shadow:0 8px 42px #0007;display:flex;align-items:center;gap:12px;overflow-wrap:anywhere}
+.toast button{margin-left:auto;flex-shrink:0}
+.workspace .invalid-config{max-width:600px;margin:auto;padding:22px;display:grid;gap:20px}
+@media print{
+  :root,html,body{color-scheme:only light!important}
+  @page{background-color:white}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important;margin:0!important;padding:0!important}
+  #root,dialog,dialog[open],dialog::backdrop{display:none!important}
+  #print-target{display:block}
+}
+@media(max-width:680px){.toast{width:max-content;max-width:95vw}.dialog-body>.toolbar .tabs button{padding-inline:8px}}
+@media(min-width:901px){.sheet-cover{display:contents}}

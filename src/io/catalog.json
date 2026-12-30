@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "10067260",
+    "title": "A 28nm 64-kb 31.6-TFLOPS/W Digital-Domain Floating-Point-Computing-Unit and Double-Bit 6T-SRAM Computing-in-Memory Macro for Floating-Point CNNs",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067260",
+    "venue": "ISSCC",
+    "no": "7.2",
+    "authors": [
+      "An Guo, Xin Si, Xi Chen et al."
+    ]
+  },
+  {
+    "id": "10067285",
+    "title": "TensorCIM: A 28nm 3.7nJ/Gather and 8.3TFLOPS/W FP32 Digital-CIM Tensor Processor for MCM-CIM-Based Beyond-NN Acceleration",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067285",
+    "venue": "ISSCC",
+    "no": "16.4",
+    "authors": [
+      "Fengbin Tu, Yiqi Wang, Zihan Wu, Weiwei Wu, Leibo Liu, Yang Hu, Shaojun Wei, Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10067305",
+    "title": "A 28nm 38-to-102-TOPS/W 8b Multiply-Less Approximate Digital SRAM Compute-In-Memory Macro for Neural-Network Inference",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067305",
+    "venue": "ISSCC",
+    "no": "7.3",
+    "authors": [
+      "Yifan He, Haikang Diao, Chen Tang, Wenbin Jia, Xiyuan Tang, Yuan Wang, Jinshan Yue, Xueqing Li, Huazhong Yang, Hongyang Jia, Yongpan Liu"
+    ]
+  },
+  {
+    "id": "10067360",
+    "title": "A 28nm 53.8TOPS/W 8b Sparse Transformer Accelerator with In-Memory Butterfly Zero Skipper for Unstructured-Pruned NN and CIM-Based Local-Attention-Reusable Engine",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067360",
+    "venue": "ISSCC",
+    "no": "16.2",
+    "authors": [
+      "Shiwei Liu, Peizhe Li, Jinshan Zhang, Yunzhengmao Wang, Haozhe Zhu, Wenning Jiang, Shan Tang, Chixiao Chen, Qi Liu, Ming Liu"
+    ]
+  },
+  {
+    "id": "10067555",
+    "title": "A 4nm 6163-TOPS/W/b 4790-TOPS/mm2/b SRAM Based Digital-Computing-in-Memory Macro Supporting Bit-Width Flexibility and Simultaneous MAC and Weight Update",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067555",
+    "venue": "ISSCC",
+    "no": "7.4",
+    "authors": [
+      "Haruki Mori, Wei-Chang Zhao, Cheng-En Lee, Chia-Fu Lee, Yu-Hao Hsu, Chao-Kai Chuang, Takeshi Hashizume, Hao-Chun Tung, Yao-Yi Liu, Shin-Rung Wu, Kerem Akarvardar, Tan-Li Chou, Hidehiro Fujiwara, Yih Wang, Yu-Der Chih, Yen-Huei Chen, Hung-Jen Liao, Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "10067842",
+    "title": "MulTCIM: A 28nm 2.24μJ/Token Attention-Token-Bit Hybrid Sparse Digital CIM-Based Accelerator for Multimodal Transformers",
+    "year": 2023,
+    "doi": "10.1109/isscc42615.2023.10067842",
+    "venue": "ISSCC",
+    "no": "16.1",
+    "authors": [
+      "Fengbin Tu, Zihan Wu, Yiqi Wang, Weiwei Wu, Leibo Liu, Yang Hu, Shaojun Wei, Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10121221",
+    "title": "iMCU: A 102-μJ, 61-ms Digital In-Memory Computing-based Microcontroller Unit for Edge TinyML",
+    "year": 2023,
+    "doi": "10.1109/cicc57935.2023.10121221",
+    "venue": "CICC",
+    "no": "",
+    "authors": [
+      "Chuan-Tung Lin",
+      "Paul Xuanyuanliang Huang",
+      "Jonghyun Oh",
+      "Dewei Wang",
+      "Mingoo Seok"
+    ]
+  },
+  {
+    "id": "10226612",
+    "title": "MulTCIM: Digital Computing-in-Memory-Based Multimodal Transformer Accelerator With Attention-Token-Bit Hybrid Sparsity",
+    "year": 2024,
+    "doi": "10.1109/jssc.2023.3305663",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Fengbin Tu",
+      "Zihan Wu",
+      "Yiqi Wang",
+      "Weiwei Wu",
+      "Leibo Liu",
+      "Yang Hu",
+      "Shaojun Wei",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10266328",
+    "title": "DIMCA: An Area-Efficient Digital In-Memory Computing Macro Featuring Approximate Arithmetic Hardware in 28 nm",
+    "year": 2024,
+    "doi": "10.1109/jssc.2023.3313519",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Chuan-Tung Lin, Dewei Wang, Bo Zhang, Gregory K. Chen, Phil C. Knag, Ram Kumar Krishnamurthy, Mingoo Seok",
+      "Chuan-Tung Lin",
+      "Dewei Wang",
+      "Bo Zhang",
+      "Gregory K. Chen",
+      "Phil C. Knag",
+      "Ram Kumar Krishnamurthy",
+      "Mingoo Seok"
+    ]
+  },
+  {
+    "id": "10268725",
+    "title": "D6CIM: 60.4-TOPS/W, 1.46-TOPS/mm2, 1005-Kb/mm2 Digital 6T-SRAM-Based Compute-in-Memory Macro Supporting 1-to-8b Fixed-Point Arithmetic in 28-nm CMOS",
+    "year": 2023,
+    "doi": "10.1109/esscirc59616.2023.10268725",
+    "venue": "ESSCIRC",
+    "no": "",
+    "authors": [
+      "Jonghyun Oh, Chuan-Tung Lin, Mingoo Seok"
+    ]
+  },
+  {
+    "id": "10318181",
+    "title": "Efficient Processing of MLPerf Mobile Workloads Using Digital Compute-In-Memory Macros",
+    "year": 2024,
+    "doi": "10.1109/tcad.2023.3333290",
+    "venue": "TCAD",
+    "no": "",
+    "authors": [
+      "Xiaoyu Sun",
+      "Weidong Cao",
+      "Brian Crafton",
+      "Kerem Akarvardar",
+      "Haruki Mori",
+      "Hidehiro Fujiwara",
+      "Hiroki Noguchi",
+      "Yu-Der Chih",
+      "Meng-Fan Chang",
+      "Yih Wang",
+      "Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "10436137",
+    "title": "iMCU: A 28-nm Digital In-Memory Computing-Based Microcontroller Unit for TinyML",
+    "year": 2024,
+    "doi": "10.1109/jssc.2024.3362274",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Chuan-Tung Lin",
+      "Paul Xuanyuanliang Huang",
+      "Jonghyun Oh",
+      "Dewei Wang",
+      "Mingoo Seok"
+    ]
+  },
+  {
+    "id": "10454308",
+    "title": "20.2 A 28nm 74.34TFLOPS/W BF16 Heterogeneous CIM-Based Accelerator Exploiting Denoising-Similarity for Diffusion Models",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454308",
+    "venue": "ISSCC",
+    "no": "20.2",
+    "authors": [
+      "Ruiqi Guo",
+      "Lei Wang",
+      "Xiaofeng Chen",
+      "Hao Sun",
+      "Zhiheng Yue",
+      "Yubin Qin",
+      "Huiming Han",
+      "Yang Wang",
+      "Fengbin Tu",
+      "Shaojun Wei",
+      "Yang Hu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10454387",
+    "title": "30.6 Vecim: A 289.13GOPS/W RISC-V Vector Co-Processor with Compute-in-Memory Vector Register File for Efficient High-Performance Computing",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454387",
+    "venue": "ISSCC",
+    "no": "30.6",
+    "authors": [
+      "Yipeng Wang",
+      "Mengtian Yang",
+      "Chieh-Pu Lo",
+      "Jaydeep P. Kulkarni"
+    ]
+  },
+  {
+    "id": "10454397",
+    "title": "30.3 VIP-Sat: A Boolean Satisfiability Solver Featuring 5×12 Variable In-Memory Processing Elements with98% Solvability for50-Variables218-Clauses3-SAT Problems",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454397",
+    "venue": "ISSCC",
+    "no": "30.3",
+    "authors": [
+      "Chaeyun Shim",
+      "Jooyoung Bae",
+      "Bongjin Kim"
+    ]
+  },
+  {
+    "id": "10454482",
+    "title": "20.1 NVE: A 3nm 23.2TOPS/W 12b-Digital-CIM-Based Neural Engine for High-Resolution Visual-Quality Enhancement on Smart Devices",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454482",
+    "venue": "ISSCC",
+    "no": "20.1",
+    "authors": [
+      "Ming-En Shih",
+      "Shih-Wei Hsieh",
+      "Ping-Yuan Tsai",
+      "Ming-Hung Lin",
+      "Pei-Kuei Tsung",
+      "En-Jui Chang",
+      "Jenwei Liang",
+      "Shu-Hsin Chang",
+      "Chung-Lun Huang",
+      "You-Yu Nian",
+      "Zhe Wan",
+      "Sushil Kumar",
+      "Cheng-Xin Xue",
+      "Gajanan Jedhe",
+      "Hidehiro Fujiwara",
+      "Haruki Mori",
+      "Chih-Wei Chen",
+      "Po-Hua Huang",
+      "Chih-Feng Juan",
+      "Chung-Yi Chen",
+      "Tsung-Yao Lin",
+      "Ch Wang",
+      "Chih-Cheng Chen",
+      "Kevin Jou"
+    ]
+  },
+  {
+    "id": "10454556",
+    "title": "34.4 A 3nm, 32.5TOPS/W, 55.0TOPS/mm 2 and 3.78Mb/mm 2 Fully-Digital Compute-in-Memory Macro Supporting INT12 × INT12 with a Parallel-MAC Architecture and Foundry 6T-SRAM Bit Cell",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454556",
+    "venue": "ISSCC",
+    "no": "34.4",
+    "authors": [
+      "Hidehiro Fujiwara",
+      "Haruki Mori",
+      "Wei-Chang Zhao",
+      "Kinshuk Khare",
+      "Cheng-En Lee",
+      "Xiaochen Peng",
+      "Vineet Joshi",
+      "Chao-Kai Chuang",
+      "Shu-Huan Hsu",
+      "Takeshi Hashizume",
+      "Toshiaki Naganuma",
+      "Chen-Hung Tien",
+      "Yao-Yi Liu",
+      "Yen-Chien Lai",
+      "Chia-Fu Lee",
+      "Tan-Li Chou",
+      "Kerem Akarvardar",
+      "Saman Adham",
+      "Yih Wang",
+      "Yu-Der Chih",
+      "Yen-Huei Chen",
+      "Hung-Jen Liao",
+      "Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "10454567",
+    "title": "34.1 A 28nm 83.23TFLOPS/W POSIT-Based Compute-in-Memory Macro for High-Accuracy AI Applications",
+    "year": 2024,
+    "doi": "10.1109/isscc49657.2024.10454567",
+    "venue": "ISSCC",
+    "no": "34.1",
+    "authors": [
+      "Yang Wang",
+      "Xiaolong Yang",
+      "Yubin Qin",
+      "Zhiren Zhao",
+      "Ruiqi Guo",
+      "Zhiheng Yue",
+      "Huiming Han",
+      "Shaojun Wei",
+      "Yang Hu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10477933",
+    "title": "A 28-nm 64-kb 31.6-TFLOPS/W Digital-Domain Floating-Point-Computing-Unit and Double-Bit 6T-SRAM Computing-in-Memory Macro for Floating-Point CNNs",
+    "year": 2024,
+    "doi": "10.1109/jssc.2024.3375359",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "An Guo",
+      "Chen Xi",
+      "Fangyuan Dong",
+      "Xingyu Pu",
+      "Dongqi Li",
+      "Jingmin Zhang",
+      "Xueshan Dong",
+      "Hui Gao",
+      "Yiran Zhang",
+      "Bo Wang",
+      "Jun Yang",
+      "Xin Si"
+    ]
+  },
+  {
+    "id": "10528985",
+    "title": "A 28nm 128TFLOPS/W Computing-In-Memory Engine Supporting One-Shot Floating-Point NN Inference and On-Device Fine-Tuning for Edge AI",
+    "year": 2024,
+    "doi": "10.1109/cicc60959.2024.10528985",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10529046",
+    "title": "S2D-CIM: A 22nm 128Kb Systolic Digital Compute-in-Memory Macro with Domino Data Path for Flexible Vector Operation and 2-D Weight Update in Edge AI Applications",
+    "year": 2024,
+    "doi": "10.1109/cicc60959.2024.10529046",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10529048",
+    "title": "STAR-SRAM: 43.06-TFLOPS/W, 1.89-TFLOPS/mm 2 , 400-Kb/mm 2 Floating-Point SRAM-Based Digital Computing-in-Memory Macro in 28-nm CMOS",
+    "year": 2024,
+    "doi": "10.1109/cicc60959.2024.10529048",
+    "venue": "CICC",
+    "no": "",
+    "authors": [
+      "Chuan-Tung Lin",
+      "Jonghyun Oh",
+      "Kevin Lee",
+      "Mingoo Seok"
+    ]
+  },
+  {
+    "id": "10529063",
+    "title": "Quartet: A 22nm 0.09mJ/Inference Digital Compute-in-Memory Versatile AI Accelerator with Heterogeneous Tensor Engines and Off-Chip-Less Dataflow",
+    "year": 2024,
+    "doi": "10.1109/cicc60959.2024.10529063",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10529079",
+    "title": "A 1-TFLOPS/W, 28-nm Deep Neural Network Accelerator Featuring Online Compression and Decompression and BF16 Digital In-Memory-Computing Hardware",
+    "year": 2024,
+    "doi": "10.1109/cicc60959.2024.10529079",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10555118",
+    "title": "TensorCIM: Digital Computing-in-Memory Tensor Processor With Multichip-Module-Based Architecture for Beyond-NN Acceleration",
+    "year": 2025,
+    "doi": "10.1109/jssc.2024.3406569",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Yiqi Wang",
+      "Zihan Wu",
+      "Weiwei Wu",
+      "Leibo Liu",
+      "Yang Hu",
+      "Shaojun Wei",
+      "Fengbin Tu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10622078",
+    "title": "A Multiply-Less Approximate SRAM Compute-In-Memory Macro for Neural-Network Inference",
+    "year": 2025,
+    "doi": "10.1109/jssc.2024.3433417",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Haikang Diao",
+      "Yifan He",
+      "Xuan Li",
+      "Chen Tang",
+      "Wenbin Jia",
+      "Jinshan Yue",
+      "Haoyang Luo",
+      "Jiahao Song",
+      "Xueqing Li",
+      "Huazhong Yang",
+      "Hongyang Jia",
+      "Yongpan Liu",
+      "Yuan Wang",
+      "Xiyuan Tang"
+    ]
+  },
+  {
+    "id": "10631443",
+    "title": "ETCIM: An Error-Tolerant Digital-CIM Processor with Redundancy-Free Repair and Run-Time MAC and Cell Error Correction",
+    "year": 2024,
+    "doi": "10.1109/vlsitechnologyandcir46783.2024.10631443",
+    "venue": "VLSI",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10631459",
+    "title": "A 28nm 4170-TFLOPS/W/b and 195-TFLOPS/mm2/b Multiply-Free Fully-Digital Floating-Point Compute-In-Memory Macro with Mitchell's Approximation",
+    "year": 2024,
+    "doi": "10.1109/vlsitechnologyandcir46783.2024.10631459",
+    "venue": "VLSI",
+    "no": "",
+    "authors": [
+      "Ruiqi Guo",
+      "Xiaofeng Chen",
+      "Lei Wang",
+      "Fengbin Tu",
+      "Shaojun Wei",
+      "Yang Hu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10684274",
+    "title": "S2D-CIM: SRAM-Based Systolic Digital Compute-in-Memory Framework With Domino Data Path Supporting Flexible Vector Operation and 2-D Weight Update",
+    "year": 2024,
+    "doi": "10.1109/lssc.2024.3463697",
+    "venue": "SSC-L",
+    "no": "",
+    "authors": [
+      "Meng Wu",
+      "Wenjie Ren",
+      "Peiyu Chen",
+      "Wentao Zhao",
+      "Tianyu Jia",
+      "Le Ye"
+    ]
+  },
+  {
+    "id": "10829928",
+    "title": "A Computing-in-Memory Engine Supporting One-Shot Floating-Point NN Inference and On-Device Fine-Tuning for Edge AI",
+    "year": 2025,
+    "doi": "10.1109/jssc.2024.3522304",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Haikang Diao",
+      "Haoyang Luo",
+      "Jiahao Song",
+      "Bocheng Xu",
+      "Runsheng Wang",
+      "Yuan Wang",
+      "Xiyuan Tang"
+    ]
+  },
+  {
+    "id": "10873364",
+    "title": "An Energy-Efficient POSIT Compute-in-Memory Macro for High-Accuracy AI Applications",
+    "year": 2025,
+    "doi": "10.1109/jssc.2025.3532654",
+    "venue": "JSSC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "10904573",
+    "title": "37.6 A 22nm 60.81TFLOPS/W Diffusion Accelerator with Bandwidth-Aware Memory Partition and BL-Segmented Compute-in-Memory for Efficient Multi-Task Content Generation",
+    "year": 2025,
+    "doi": "10.1109/isscc49661.2025.10904573",
+    "venue": "ISSCC",
+    "no": "37.6",
+    "authors": [
+      "Yiqi Jing",
+      "Jiaqi Zhou",
+      "Yiyang Sun",
+      "Siyuan He",
+      "Peiyu Chen",
+      "Ru Huang",
+      "Le Ye",
+      "Tianyu Jia"
+    ]
+  },
+  {
+    "id": "10904659",
+    "title": "14.5 A 28nm 192.3TFLOPS/W Accurate/Approximate Dual-Mode-Transpose Digital 6T-SRAM CIM Macro for Floating-Point Edge Training and Inference",
+    "year": 2025,
+    "doi": "10.1109/isscc49661.2025.10904659",
+    "venue": "ISSCC",
+    "no": "14.5",
+    "authors": [
+      "Yiyang Yuan",
+      "Bingxin Zhang",
+      "Yiming Yang",
+      "Yishan Luo",
+      "Qirui Chen",
+      "Shidong Lv",
+      "Hao Wu",
+      "Cailian Ma",
+      "Ming Li",
+      "Jinshan Yue",
+      "Xinghua Wang",
+      "Guozhong Xing",
+      "Pui-In Mak",
+      "Xiaoran Li",
+      "Feng Zhang"
+    ]
+  },
+  {
+    "id": "10904702",
+    "title": "14.4 A 51.6TFLOPs/W Full-Datapath CIM Macro Approaching Sparsity Bound and <2-30 Loss for Compound AI",
+    "year": 2025,
+    "doi": "10.1109/isscc49661.2025.10904702",
+    "venue": "ISSCC",
+    "no": "14.4",
+    "authors": [
+      "Zhiheng Yue",
+      "Xujiang Xiang",
+      "Yang Wang",
+      "Ruiqi Guo",
+      "Huiming Han",
+      "Shaojun Wei",
+      "Yang Hu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "10904738",
+    "title": "14.3 A 28nm 17.83-to-62.84TFLOPS/W Broadcast-Alignment Floating-Point CIM Macro with Non-Two's-Complement MAC for CNNs and Transformers",
+    "year": 2025,
+    "doi": "10.1109/isscc49661.2025.10904738",
+    "venue": "ISSCC",
+    "no": "14.3",
+    "authors": [
+      "Xing Wang",
+      "Tianhui Jiao",
+      "Yi Yang",
+      "Shaochen Li",
+      "Dongqi Li",
+      "An Guo",
+      "Yuhui Shi",
+      "Yuchen Tang",
+      "Jinwu Chen",
+      "Zhican Zhang",
+      "Zhichao Liu",
+      "Bo Liu",
+      "Weiwei Shan",
+      "Xin Wang",
+      "Hao Cai",
+      "Wenwu Zhu",
+      "Jun Yang",
+      "Xin Si"
+    ]
+  },
+  {
+    "id": "10904805",
+    "title": "14.7 NeuroPilot: A 28nm, 69.4fJ/node and 0.22ns/node, 32×32 Mimetic-Path-Searching CIM-Macro with Dynamic-Logic Pilot PE and Dual-Direction Searching",
+    "year": 2025,
+    "doi": "10.1109/isscc49661.2025.10904805",
+    "venue": "ISSCC",
+    "no": "14.7",
+    "authors": [
+      "An Guo",
+      "Jingmin Zhang",
+      "Xingyu Pu",
+      "Yi Yang",
+      "Defa Wu",
+      "Yuchen Tang",
+      "Yuhui Shi",
+      "Yinghai Gao",
+      "Zhichao Liu",
+      "Bo Wang",
+      "Tianzhu Xiong",
+      "Zhaoyang Zhang",
+      "Xi Chen",
+      "Jinwu Chen",
+      "Feiran Liu",
+      "Xing Wang",
+      "Xinning Liu",
+      "Weiwei Shan",
+      "Bo Liu",
+      "Hao Cai",
+      "Xin Si",
+      "Jun Yang"
+    ]
+  },
+  {
+    "id": "10982870",
+    "title": "A 52.03TOPS/W DCIM-Based Accelerator with FlashAttention and Sparsity-Aware Alignment for LLMs",
+    "year": 2025,
+    "doi": "10.1109/cicc63670.2025.10982870",
+    "venue": "CICC",
+    "no": "",
+    "authors": [
+      "Bo Liu",
+      "Xingyu Xu",
+      "Yang Zhang",
+      "Xilong Kang",
+      "Qingwen Wei",
+      "Zihan Zou",
+      "Jun Yang",
+      "Hao Cai",
+      "Xin Si"
+    ]
+  },
+  {
+    "id": "10982878",
+    "title": "A 28nm 20.9-137.2 TOPS/W Output-Stationary SRAM Compute-in-Memory Macro Featuring Dynamic Look-ahead Zero Weight Skipping and Runtime Partial Sum Quantization",
+    "year": 2025,
+    "doi": "10.1109/cicc63670.2025.10982878",
+    "venue": "CICC",
+    "no": "",
+    "authors": [
+      "Xiaofeng Hu",
+      "HanGyeol Mun",
+      "Jian Meng",
+      "Yuan Liao",
+      "Amitesh Sridharan",
+      "Jae-sun Seo"
+    ]
+  },
+  {
+    "id": "10983358",
+    "title": "Pro-Cache-CIM: A 28nm 69.4TOPS/W Product-Cache-based Digital-Compute-in-Memory Macro Leveraging Data Locality Pattern in Vision AI Tasks",
+    "year": 2025,
+    "doi": "10.1109/cicc63670.2025.10983358",
+    "venue": "CICC",
+    "no": "",
+    "authors": [
+      "Wenbin Jia",
+      "Yifan He",
+      "Xiang Li",
+      "Yixuan Xie",
+      "Zongle Huang",
+      "Wenxun Wang",
+      "Boju Chen",
+      "Yaolei Li",
+      "Jinshan Yue",
+      "Xueqing Li",
+      "Huazhong Yang",
+      "Hongyang Jia",
+      "Yongpan Liu"
+    ]
+  },
+  {
+    "id": "10993192",
+    "title": "SEGA-DCIM: Design Space Exploration-Guided Automatic Digital CIM Compiler with Multiple Precision Support",
+    "year": 2025,
+    "doi": "10.23919/date64628.2025.10993192",
+    "venue": "DATE",
+    "no": "",
+    "authors": [
+      "Haikang Diao, Haoyi Zhang, Jiahao Song, Haoyang Luo, Yibo Lin, Runsheng Wang, Yuan Wang, Xiyuan Tang"
+    ]
+  },
+  {
+    "id": "11007640",
+    "title": "ETCIM: Error-Tolerant Digital CIM Processor With Redundancy-Free Hard Error Repair and Run-Time Soft Error Correction",
+    "year": 2026,
+    "doi": "10.1109/jssc.2025.3566283",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Yiqi Wang",
+      "Zhen He",
+      "Chenggang Zhao",
+      "Zihan Wu",
+      "Mingyu Gao",
+      "Huiming Han",
+      "Shaojun Wei",
+      "Yang Hu",
+      "Fengbin Tu",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "11016687",
+    "title": "A 22-nm 109.3-to-249.5-TFLOPS/W Outlier-Aware Floating-Point SRAM Compute-in-Memory Macro for Large Language Models",
+    "year": 2026,
+    "doi": "10.1109/jssc.2025.3571315",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Siqi He",
+      "Haozhe Zhu",
+      "Hongyi Zhang",
+      "Yujie Ma",
+      "Zexing Chen",
+      "Mengjie Li",
+      "Danfeng Zhai",
+      "Chixiao Chen",
+      "Qi Liu",
+      "Xiaoyang Zeng",
+      "Ming Liu"
+    ]
+  },
+  {
+    "id": "11074897",
+    "title": "A 3nm 125 TOPS/W-29 TFLOPS/W,90 TOPS/mm²-17 TFLOPS/mm² SRAM-Based INT8 and FP16 Digital-CIM Compiler with Multi-Weight Update/Cycle",
+    "year": 2025,
+    "doi": "10.23919/vlsitechnologyandcir65189.2025.11074897",
+    "venue": "VLSI",
+    "no": "C1-1",
+    "authors": []
+  },
+  {
+    "id": "11074939",
+    "title": "LLM-CIM: A 28nm 126.7TOPS/W Input-LUT-Based Digital CIM Macro with Reconfigurable Matrix Multiplication and Nonlinear Operation Modes for LLMs",
+    "year": 2025,
+    "doi": "10.23919/vlsitechnologyandcir65189.2025.11074939",
+    "venue": "VLSI",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11113258",
+    "title": "A 28-nm 88.3-TFLOPS/W POSIT-Approximate-Calculation-Based Digital Computing-in-Memory Macro Incorporating Final-Cycle Fusion and Joint Skipping",
+    "year": 2026,
+    "doi": "10.1109/jssc.2025.3590632",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Hao Wu",
+      "Yong Chen",
+      "Ming Li",
+      "Bingxin Zhang",
+      "Rui Zhang",
+      "Yiyang Yuan",
+      "Yiming Yang",
+      "Jinshan Yue",
+      "Xinghua Wang",
+      "Xiaoran Li",
+      "Feng Zhang"
+    ]
+  },
+  {
+    "id": "11316899",
+    "title": "A 3 nm FinFET 125 TOPS/W-29 TFLOPS/W, 90 TOPS/mm 2 -17 TFLOPS/mm 2 SRAM-Based INT8, and FP16 Digital-CIM Compiler With Support for Multi-Weight Update/Cycle",
+    "year": 2026,
+    "doi": "10.1109/jssc.2025.3646072",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Haruki Mori",
+      "Je-Min Hung",
+      "Wei-Chang Zhao",
+      "Kinshuk Khare",
+      "Brian Crafton",
+      "Hiroaki Ishii",
+      "Cheng-En Lee",
+      "Xiaochen Peng",
+      "Xiaoyu Sun",
+      "Yorinobu Fujino",
+      "Chia-Jung Tsen",
+      "Vineet Joshi",
+      "Chao-Kai Chuang",
+      "Takeshi Hashizume",
+      "Chia-Fu Lee",
+      "Tan-Li Chou",
+      "Kerem Akarvardar",
+      "Saman Adham",
+      "Yih Wang",
+      "Hidehiro Fujiwara",
+      "Yu-Der Chih",
+      "Yen-Huei Chen",
+      "Hung-Jen Liao",
+      "Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "11409034",
+    "title": "30.1 A 28nm 127.54TFLOPS/W MXFP6 and 117.42TFLOPS/W MXFP8 Compute-in-Memory Macro with Adaptive-Preserved-Bit-Width and Serial-Dual-Bit-Sliding Schemes",
+    "year": 2026,
+    "doi": "10.1109/isscc49663.2026.11409034",
+    "venue": "ISSCC",
+    "no": "30.1",
+    "authors": [
+      "Xing Wang",
+      "Yucheng Du",
+      "Tianhui Jiao",
+      "Defa Wu",
+      "Xi Chen",
+      "Miaoyu Tang",
+      "Yi Yang",
+      "Zhichao Liu",
+      "An Guo",
+      "Gaoming Fu",
+      "Peng Li",
+      "Jun Dong",
+      "Bo Liu",
+      "Xinning Liu",
+      "Weiwei Shan",
+      "Hao Cai",
+      "Guangyu Sun",
+      "Lin Tong",
+      "Jun Yang",
+      "Xin Si"
+    ]
+  },
+  {
+    "id": "11409100",
+    "title": "18.2 A 22nm 1.87ms/Frame Streaming Multi-Speaker ASR Accelerator Leveraging Contextual-Aware Redundancy Skipping with 2D-Writable Microscaling Compute-in-Memory and Similarity-Aware TCAM Design",
+    "year": 2026,
+    "doi": "10.1109/isscc49663.2026.11409100",
+    "venue": "ISSCC",
+    "no": "18.2",
+    "authors": [
+      "Wenjie Ren",
+      "Mingxuan Li",
+      "Zhenghao Jin",
+      "Yifan Ding",
+      "Ruohuang Xu",
+      "Xiangjun Ye",
+      "Yufei Ma",
+      "Tianyu Jia",
+      "Le Ye"
+    ]
+  },
+  {
+    "id": "11409207",
+    "title": "30.9 A 147TOPS/W, 250TOPS/mm 2 , Fully Synthesizable, Digital Compute-in-Memory Accelerator Supporting INT8×INT8 with Zero-Point Quantization in Intel 18A Technology",
+    "year": 2026,
+    "doi": "10.1109/isscc49663.2026.11409207",
+    "venue": "ISSCC",
+    "no": "30.9",
+    "authors": [
+      "Amit Agarwal",
+      "Steven K. Hsu",
+      "Mark A. Anders",
+      "Arnab Raha",
+      "Deepak A. Mathaikutty",
+      "Ram Krishnamurthy"
+    ]
+  },
+  {
+    "id": "11409250",
+    "title": "A 16nm, 1Mb, 1-to-8b-Configurable 444.21TOPS/W Fully Digital SRAM Compute-in-Memory Macro for Hybrid SNN-CNN Edge Computing",
+    "year": 2026,
+    "doi": "10.1109/isscc49663.2026.11409250",
+    "venue": "ISSCC",
+    "no": "30.8",
+    "authors": [
+      "Yao-Kai Yeh",
+      "Jian-Wei Su",
+      "Ting-Hao Hsu",
+      "Mai Tseng",
+      "Jen-Chun Tien",
+      "Ko-Chi Chen",
+      "Chih-Yen Yue",
+      "Yu-En Lin",
+      "Yu-Jia Hu",
+      "Le-Jung Hsieh",
+      "Jyun-Cheng Bai",
+      "Yu-Sheng Kao",
+      "Tsung-Han Lou",
+      "Hung-Hsi Hsu",
+      "De-Qi You",
+      "Sheu Shyh-Shyuan",
+      "Wei-Chung Lo",
+      "Shih-Chieh Chang",
+      "Ya-Tang Yang",
+      "Chung-Chuan Lo",
+      "Ren-Shuo Liu",
+      "Chih-Cheng Hsieh",
+      "Kea-Tiong Tang",
+      "Meng-Fan Chang"
+    ]
+  },
+  {
+    "id": "11409281",
+    "title": "30.4 A 28nm 106.85TOPS/W and 77.68TFLOPS/W CIM Macro with Stage-Wise-Enabled Lossless Compressors Based on Sign-Bit-Embedded Transition-Counting-Lines for Edge-AI Devices",
+    "year": 2026,
+    "doi": "10.1109/isscc49663.2026.11409281",
+    "venue": "ISSCC",
+    "no": "30.4",
+    "authors": [
+      "Lichen Feng",
+      "Yunlong Liu",
+      "Lin Wu",
+      "Dong Li",
+      "Zhangming Zhu"
+    ]
+  },
+  {
+    "id": "11456066",
+    "title": "OS-CIM: A 28-nm Output-Stationary SRAM Compute-in-Memory Macro Featuring Dynamic Look-Ahead Zero Weight Skipping and Runtime Partial Sum Quantization",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3675444",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Xiaofeng Hu",
+      "HanGyeol Mun",
+      "Yifan He",
+      "Jian Meng",
+      "Yuan Liao",
+      "Jae-sun Seo"
+    ]
+  },
+  {
+    "id": "11475654",
+    "title": "A 28-nm Digital Transpose SRAM Compute-in-Memory Macro With Accurate/Approximate Dual Mode for Floating-Point Edge Training and Inference",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3679560",
+    "venue": "JSSC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11495425",
+    "title": "Denim: Heterogeneous Compute-in-Memory Accelerator Exploiting Denoising-Similarity for Diffusion Models",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3684745",
+    "venue": "JSSC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11509467",
+    "title": "D2CIM: A 28nm 53.3 TFLOPS/W Decoding Digital CIM Macro for Efficient FlashMLA-based LLM Inference",
+    "year": 2026,
+    "doi": "10.1109/cicc65509.2026.11509467",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11509500",
+    "title": "TOKCIM: A 65nm All-Digital Compute-in-Memory Transformer Accelerator with Advanced Weight Sparsity Handling and SoftMax Acceleration",
+    "year": 2026,
+    "doi": "10.1109/cicc65509.2026.11509500",
+    "venue": "CICC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11543489",
+    "title": "STAR-SRAM: 16-bit Floating-Point SRAM-Based Digital Computing-in-Memory Macro in a 28 nm",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3694927",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Chuan-Tung Lin",
+      "Jonghyun Oh",
+      "Mingoo Seok"
+    ]
+  },
+  {
+    "id": "11577204",
+    "title": "A 2nm 234.4 TOPS/W and 511.9 TOPS/mm2 Digital Computing-in-Memory Compiler with Multiple MAC Units per Weight and Multiple Data Format Support",
+    "year": 2026,
+    "doi": "10.1109/vlsitechnologyandcir65830.2026.11577204",
+    "venue": "VLSI",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11577409",
+    "title": "A 28nm 44.15TFLOPS/W and 1.57TFLOPS/mm2 Joint-Alignment Floating-Point CIM Macro with ISO26262 ASIL-D Safety Level for Autonomous Driving",
+    "year": 2026,
+    "doi": "10.1109/vlsitechnologyandcir65830.2026.11577409",
+    "venue": "VLSI",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11577503",
+    "title": "A 40nm 24.85-to-80.59 TFLOPS/W FP8 Computing-in-Memory Macro with Outlier-Aware Hierarchical-Alignment for Edge Transformers",
+    "year": 2026,
+    "doi": "10.1109/vlsitechnologyandcir65830.2026.11577503",
+    "venue": "VLSI",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11641834",
+    "title": "A 28-nm Sign-Bit-Embedded Bit-Parallel SRAM Compute-in-Memory Macro With Stage-Wise-Enabled Transition-Counting-Lines and Accumulators for Edge-AI Devices",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3718075",
+    "venue": "JSSC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "11655557",
+    "title": "MTDiff : A Multi-Task Diffusion Accelerator With Bandwidth-Aware Memory Partition and Efficient Digital Compute-in-Memory",
+    "year": 2026,
+    "doi": "10.1109/jssc.2026.3718715",
+    "venue": "JSSC",
+    "no": "",
+    "authors": []
+  },
+  {
+    "id": "9062938",
+    "title": "CIM-Spin: A 0.5-to-1.2V Scalable Annealing Processor Using Digital Compute-In-Memory Spin Operators and Register-Based Spins for Combinatorial Optimization Problems",
+    "year": 2020,
+    "doi": "10.1109/isscc19947.2020.9062938",
+    "venue": "ISSCC",
+    "no": "31.2",
+    "authors": [
+      "Yuqi Su, Hyunjoon Kim, Bongjin Kim"
+    ]
+  },
+  {
+    "id": "9365766",
+    "title": "An 89TOPS/W and 16.3TOPS/mm2 All-Digital SRAM-Based Full-Precision Compute-In Memory Macro in 22nm for Machine-Learning Edge Applications",
+    "year": 2021,
+    "doi": "10.1109/isscc42613.2021.9365766",
+    "venue": "ISSCC",
+    "no": "16.4",
+    "authors": [
+      "Yu-Der Chih, Po-Hao Lee, Hidehiro Fujiwara, Yi-Chun Shih, Chia-Fu Lee, Rawan Naous, Yu-Lin Chen, Chieh-Pu Lo, Cheng-Han Lu, Haruki Mori, Wei-Chang Zhao, Dar Sun, Mahmut E. Sinangil, Yen-Huei Chen, Tan-Li Chou, Kerem Akarvardar, Hung-Jen Liao, Yih Wang, Meng-Fan Chang, Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "9373949",
+    "title": "Colonnade: A Reconfigurable SRAM-Based Digital Bit-Serial Compute-In-Memory Macro for Processing Neural Networks",
+    "year": 2021,
+    "doi": "10.1109/jssc.2021.3061508",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Hyunjoon Kim, Taegeun Yoo, Tony Tae-Hyoung Kim, Bongjin Kim"
+    ]
+  },
+  {
+    "id": "9731545",
+    "title": "A 1.041-Mb/mm2 27.38-TOPS/W Signed-INT8 Dynamic-Logic-Based ADC-less SRAM Compute-In-Memory Macro in 28nm with Reconfigurable Bitwise Operation for AI and Embedded Applications",
+    "year": 2022,
+    "doi": "10.1109/isscc42614.2022.9731545",
+    "venue": "ISSCC",
+    "no": "11.7",
+    "authors": [
+      "Bonan Yan, Jeng-Long Hsu, Pang-Cheng Yu, Chia-Chi Lee, Yaojun Zhang, Wenshuo Yue, Guoqiang Mei, Yuchao Yang, Yue Yang, Hai Li, Yiran Chen, Ru Huang"
+    ]
+  },
+  {
+    "id": "9731645",
+    "title": "A 28nm 15.59μJ/Token Full-Digital Bitline-Transpose CIM-Based Sparse Transformer Accelerator with Pipeline/Parallel Reconfigurable Modes",
+    "year": 2022,
+    "doi": "10.1109/isscc42614.2022.9731645",
+    "venue": "ISSCC",
+    "no": "29.3",
+    "authors": [
+      "Fengbin Tu, Zihan Wu, Yiqi Wang, Ling Liang, Liu Liu, Yufei Ding, Leibo Liu, Shaojun Wei, Yuan Xie, Shouyi Yin"
+    ]
+  },
+  {
+    "id": "9731659",
+    "title": "DIMC: 2219TOPS/W 2569F2/b Digital In-Memory Computing Macro in 28nm Based on Approximate Arithmetic Hardware",
+    "year": 2022,
+    "doi": "10.1109/isscc42614.2022.9731659",
+    "venue": "ISSCC",
+    "no": "16.1",
+    "authors": [
+      "Dewei Wang, Chuan-Tung Lin, Gregory K. Chen, Phil Knag, Ram K. Krishnamurthy, Mingoo Seok"
+    ]
+  },
+  {
+    "id": "9731754",
+    "title": "A 5-nm 254-TOPS/W 221-TOPS/mm2 Fully-Digital Computing-in-Memory Macro Supporting Wide-Range Dynamic-Voltage-Frequency Scaling and Simultaneous MAC and Write Operations",
+    "year": 2022,
+    "doi": "10.1109/isscc42614.2022.9731754",
+    "venue": "ISSCC",
+    "no": "11.6",
+    "authors": [
+      "Hidehiro Fujiwara, Haruki Mori, Wei-Chang Zhao et al."
+    ]
+  },
+  {
+    "id": "9731762",
+    "title": "A 28nm 29.2TFLOPS/W BF16 and 36.5TOPS/W INT8 Reconfigurable Digital CIM Processor with Unified FP/INT Pipeline and Bitwise In-Memory Booth Multiplication for Cloud Deep Learning Acceleration",
+    "year": 2022,
+    "doi": "10.1109/isscc42614.2022.9731762",
+    "venue": "ISSCC",
+    "no": "15.5",
+    "authors": [
+      "Fengbin Tu, Yiqi Wang, Zihan Wu, Ling Liang, Yufei Ding, Bongjin Kim, Leibo Liu, Shaojun Wei, Yuan Xie, Shouyi Yin"
+    ]
+  },
+  {
+    "id": "9830438",
+    "title": "A 12nm 121-TOPS/W 41.6-TOPS/mm2 All Digital Full Precision SRAM-based Compute-in-Memory with Configurable Bit-width For AI Edge Applications",
+    "year": 2022,
+    "doi": "10.1109/vlsitechnologyandcir46769.2022.9830438",
+    "venue": "VLSI",
+    "no": "",
+    "authors": [
+      "Chia-Fu Lee, Cheng-Han Lu, Cheng-En Lee, Haruki Mori, Hidehiro Fujiwara, Yi-Chun Shih, Tan-Li Chou, Yu-Der Chih, Tsung-Yung Jonathan Chang",
+      "Chia-Fu Lee",
+      "Cheng-Han Lu",
+      "Cheng-En Lee",
+      "Haruki Mori",
+      "Hidehiro Fujiwara",
+      "Yi-Chun Shih",
+      "Tan-Li Chou",
+      "Yu-Der Chih",
+      "Tsung-Yung Jonathan Chang"
+    ]
+  },
+  {
+    "id": "9931922",
+    "title": "TranCIM: Full-Digital Bitline-Transpose CIM-based Sparse Transformer Accelerator With Pipeline/Parallel Reconfigurable Modes",
+    "year": 2023,
+    "doi": "10.1109/jssc.2022.3213542",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Fengbin Tu",
+      "Zihan Wu",
+      "Yiqi Wang",
+      "Ling Liang",
+      "Liu Liu",
+      "Yufei Ding",
+      "Leibo Liu",
+      "Shaojun Wei",
+      "Yuan Xie",
+      "Shouyi Yin"
+    ]
+  },
+  {
+    "id": "9968289",
+    "title": "ReDCIM: Reconfigurable Digital Computing- In -Memory Processor With Unified FP/INT Pipeline for Cloud AI Acceleration",
+    "year": 2023,
+    "doi": "10.1109/jssc.2022.3222059",
+    "venue": "JSSC",
+    "no": "",
+    "authors": [
+      "Fengbin Tu",
+      "Yiqi Wang",
+      "Zihan Wu",
+      "Ling Liang",
+      "Yufei Ding",
+      "Bongjin Kim",
+      "Leibo Liu",
+      "Shaojun Wei",
+      "Yuan Xie",
+      "Shouyi Yin"
+    ]
+  }
+]

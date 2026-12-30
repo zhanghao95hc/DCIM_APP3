@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline'">
+<title>临界点 · DCIM Lab 使用手册</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;color:#1e2a33;background:#f7f9fa;font-size:16px;line-height:1.82;scroll-padding:24px}
+*{box-sizing:border-box}body,h1,h2,h3,p,ul,ol,figure{margin:0}body{display:grid;grid-template-columns:270px minmax(0,1fr);align-items:start}
+aside{position:sticky;top:0;background:#10181d;color:#d9e0e6;min-height:100vh;padding:32px 26px;max-height:100vh;overflow:auto}
+aside strong{display:block;color:#6de9c3;font-size:20px}aside small{color:#a2b0bb;letter-spacing:.08em}nav{margin-top:28px}
+a{color:#136751;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+nav a{display:block;color:#d9e0e6;padding:7px 0;font-size:15px}nav a:hover{color:#87f4d6}nav span{color:#85949f;margin-right:12px;font-family:Consolas,monospace}
+main{width:min(940px,100%);margin-inline:auto;padding:56px clamp(18px,4vw,62px);background:white;border-inline:1px solid #e7ebef}
+h1{font-size:2.05rem;letter-spacing:-.03em;line-height:1.38}h2{font-size:1.45rem;padding-top:30px;border-top:1px solid #dbe2e7;line-height:1.5}
+h3{font-size:1.08rem;color:#25584c}h1+p{color:#50616d;font-size:1.09rem}section{margin-top:36px}
+section>*+*,header>*+*{margin-top:14px}ul,ol{padding-left:1.55em}li+li{margin-top:6px}li::marker{color:#176d58;font-weight:bold}
+b,strong{font-weight:650}table{border-collapse:collapse;width:100%;font-size:.93rem}
+td,th{text-align:left;vertical-align:top;padding:9px 12px;border:1px solid #dbe1e6;overflow-wrap:anywhere}th{background:#edf3f3}
+blockquote,pre{margin:14px 0 0;background:#eff8f5;border-left:4px solid #22836b;padding:13px 18px;color:#183e36}
+pre,code,kbd{font-family:Consolas,"Microsoft YaHei UI",monospace;background:#f1f5f6;border-radius:4px;font-size:.94em;padding:2px 5px;overflow-wrap:anywhere}
+pre{padding:14px 17px;white-space:pre-wrap}kbd{border:1px solid #ccd6de;white-space:nowrap}
+figure{background:#111a20;color:white;padding:20px 24px;border-radius:7px;margin-top:22px;font-variant-numeric:tabular-nums}
+figure div{display:grid;gap:12px;grid-template-columns:75px minmax(0,1fr) 122px;align-items:center}
+figure i{height:12px;background:#aab1ff;display:block;border-radius:2px}figure div+div{margin-top:9px}figcaption{margin-top:12px;font-size:14px;color:#bdc9d2}
+footer{margin-top:42px;color:#63727e;font-size:.87em}
+@media(max-width:840px){body{display:block}aside{position:static;min-height:0;padding:18px 24px}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px;margin-top:12px}nav a{font-size:13px}main{padding-top:26px}figure{padding:14px}figure div{grid-template-columns:60px minmax(0,1fr) 98px;font-size:13px}}
+@media print{aside{display:none}body{display:block;background:white}main{padding:0;max-width:none;border:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}h1,h2,h3{break-after:avoid}tr,pre,blockquote,figure{break-inside:avoid}:root{font-size:10pt;line-height:1.6}@page{size:A4;margin:17mm}}
+</style>
+</head><body>
+<aside>
+<strong>临界点　DCIM Lab</strong>
+<small>使用手册　1.0.0</small>
+<nav>
+<a href="#begin"><span>01</span>首个实验</a>
+<a href="#trial"><span>02</span>安排验证与回填</a>
+<a href="#timeline"><span>03</span>定位端口争用</a>
+<a href="#timing"><span>04</span>排程模型</a>
+<a href="#search"><span>05</span>找反例与反推</a>
+<a href="#ppa"><span>06</span>面积与能量口径</a>
+<a href="#numeric"><span>07</span>精度核对与故障</a>
+<a href="#input"><span>08</span>导入格式</a>
+<a href="#papers"><span>09</span>文献对照</a>
+<a href="#review"><span>10</span>记录复核与报告</a>
+<a href="#backup"><span>11</span>备份与恢复</a>
+<a href="#keys"><span>12</span>快捷键与排错</a>
+</nav>
+</aside>
+<main>
+<header>
+<h1>下一次仿真，测什么才会改变选择？</h1>
+<p>临界点把 SRAM 数字存内计算宏的排程、条件和依据放在同一份可复算的实验里。先找出能改变判断的最小差异，再用对应的模拟或测量结果验证。</p>
+<figure>
+<div><b>A 方案</b><i style="width:100%"></i><span>1,312.000 ns</span></div>
+<div><b>B 方案</b><i style="width:98.899%;background:#6de9c3"></i><span>1,297.561 ns</span></div>
+<figcaption>默认 INT8 教学算例。两者相差 14.439 ns，在 B 的 410 MHz 时钟下，只多等待 6 拍就足以改变选择。</figcaption>
+</figure>
+</header>
+<section id="begin">
+<h2>01　用三分钟跑完第一次复核</h2>
+<ol>
+<li>双击 <b>临界点-DCIM-Lab.exe</b>，选择「宏实验室 → INT8 · 写口与计算」。A 采用 16 B/拍写口，B 将向量启动间隔从 8 拍缩短到 4 拍。两侧各有 2 个权重槽，时钟 500 和 410 MHz 是输入假设。</li>
+<li>比较「B +5 拍」与「B +6 拍」。前者仍由 B 领先 2.244 ns，后者变为 A 领先约 0.195 ns。试算时侧栏保留原值，选择「应用到参数」或「应用并扫描试算值」才会把试算写入草稿。</li>
+<li>点击「原排程」，按 <kbd>Ctrl + S</kbd> 保存快照。工况名建议写入项目版本、温度、电源、工作模式和计时起止边界。</li>
+<li>按 <kbd>Ctrl + O</kbd>，打开「RTL 波形」示例。保持 B 方案和含首不含尾，确认有效信号为 <code>out_valid</code>，接收信号为 <code>out_ready</code>。</li>
+<li>查看 538 拍总时长。4 拍回压和 4 拍停顿重合了 2 拍，已经包含在起止边沿之间。开启「已核对工况和计时边界，关联历史实验」，点击「关联并复核」。</li>
+<li>在「实验记录」中可以看到原结论翻转。用复核值另开草稿，再导出报告。旧快照仍保留 B 为 532 拍的判断。</li>
+</ol>
+<blockquote>示例全部是教学输入。复核里的 538 拍来自构造的波形。它用来验证工具如何处理数据，不能证明任何真实芯片的时钟、时延或功耗。</blockquote>
+</section>
+<section id="trial">
+<h2>02　一次安排一组值得测的条件</h2>
+<p>在时序对比下点击「安排验证」。默认固定 A、B 的实现和时钟，取 M 的相邻整数。卷积改变输入宽度 W，去掉映射后重复的任务。选择「只测当前任务」可只建一行。未满足位宽或存储约束的任务会显示原因并跳过。</p>
+<table><thead><tr><th>M</th><th>A 模型拍数</th><th>B 模型拍数</th><th>这行能回答什么</th></tr></thead><tbody>
+<tr><td>4</td><td>528</td><td>528</td><td>两侧拍数相同，时钟差异能否维持 A 的优势</td></tr>
+<tr><td>5</td><td>656</td><td>532</td><td>B 的净等待会不会达到 6 拍</td></tr>
+<tr><td>6</td><td>784</td><td>536</td><td>增加复用后 B 的优势能否抵消实际供数停顿</td></tr></tbody></table>
+<h3>只测最能区分方案的两个点</h3>
+<p>选择「寻找反转条件」，每次只改变一项。下拉框按建议优先展示能使 A、B 分别领先的条件。持平的点不会被当成反转。频率取 1 kHz 网格，净等待取整数拍。默认示例中，B 为 405.488 MHz 时仍稍快，405.487 MHz 时 A 稍快。这个区间远小于常见测量波动，只用于定位数学分界。</p>
+<p>矩阵 M、K、N 或卷积输入宽度 W 最多向两侧各搜索 64 个整数。II 搜索 12 步，写口 64 步，输入、输出与 PSUM 带宽 32 步。理想端口依次尝试 64、32、16、8、4、2、1 B/拍。在每一方向遇到不可行点即停止。未发现反转只针对该范围和采样点，不代表全局最优。</p>
+<p>在「架构探索 → 反例扫描」里，也可选择「验证反转两侧」。如果扫描步长为 4，则两点代表取样位置。要找相邻整数分界，应缩小区间并改用步长 1。</p>
+<p>下载时系统会为每个有效任务冻结一份快照。保留 CSV 的表头、实验编号、任务、工况和模型列，只填写 <code>a_cycles</code>、<code>a_mhz</code>、<code>b_cycles</code>、<code>b_mhz</code> 与可选 <code>comment</code>。</p>
+<ul>
+<li>没有测量的行保持两侧拍数都为空。已测行必须有两侧总拍数，空频率保留为未知。可以把结果文件拖到程序窗口。</li>
+<li>表内编号、任务或模型值与历史实验不同，导入器会指出错列。跨机器导入表格前，先恢复原工作区备份。</li>
+<li>分次回填时，按实验编号跳过与上次拍数、频率和备注都相同的记录。如果新一轮测量完全相同且需要单独保存，请在 comment 标注运行编号。单个快照也可从「已存实验」下载空白测量表。</li>
+</ul>
+</section>
+<section id="timeline">
+<h2>03　沿时间轴定位端口争用</h2>
+<p>两条排程共用纳秒轴。点 A 或 B 方案名切换步进时钟，点拍数读数展开事件详情。可输入精确拍号、调整回放速度、查看剩余等待并直接跳到资源释放边界。拖动下方总览平移，双击总览恢复全景，双击轨道放大。</p>
+<p>选择「卷积 · 端口冲突」，以 A 时钟定位第 <b>50</b> 拍。块 1 已完成四个向量，要写回 256 B 部分和。块 2 的权重写口突发占用槽 1，到第 66 拍才结束。此处的净冲突是 16 拍。切换 B 方案可核对独立端口的差异。</p>
+<p>时钟边界从 0 开始，一个事件占用 [开始，结束)。最后一个边界表示任务完成。权重块编号从 1 开始，矩阵坐标、组号与槽号从 0 开始。超大任务显示聚合轨道，放大后查看单块事件。窄于数个像素的供数间隙可在逐拍详情里确认。</p>
+<p>「数据通路」展示指定时刻的槽状态、实际有效行列及处理阶段。阵列图是活动示意，不能当作 SRAM 物理版图。「开销明细」可单独导出总计不超过 10 万个块的事件 CSV。</p>
+</section>
+<section id="timing">
+<h2>04　排程模型 dcim-slot-1</h2>
+<h3>几何与驻留</h3>
+<p>每个独立组计算 M×K 输入乘 K×N 权重。普通卷积按单批输出空间展开，M 为输出高乘输出宽，K 为核高乘核宽乘输入通道数，N 为输出通道数。Depthwise 每个输入通道为一组，通道乘子为 1。QKᵀ 和 AV 采用用户填入的矩阵形状，组数可以表示独立头或批次，不计 softmax、转置和主存换页开销。</p>
+<pre>输出高 = floor((H + 2 × pad − kernel) / stride) + 1
+K 块数 = ceil(K / 阵列行数)
+N 块数 = ceil(N / 阵列列数)
+窗口数 = ceil(M / 驻留窗口)
+权重块总数 = 组数 × N 块数 × 窗口数 × K 块数</pre>
+<p>遍历顺序依次是组、N 块、M 窗口、K 块。WS 每次将相同权重用于该组全部 M 个向量，外部 PSUM 保存 K 块之间的中间值。OS 以设定窗口保留局部累加器，可能需要为下个窗口重新加载相同权重。完整物理阵列装载计入尾块开销，输入和输出按有效尺寸计。</p>
+<h3>重叠和冲突</h3>
+<pre>每块物理数据 = ceil(阵列行 × 阵列列 × 位宽 / 8)
+装载 L = ceil((物理字节 + 保护字节) / 写口 B/拍)
+发出间隔 = max(II, 单向量供数拍数)
+首结果 = max(指定延迟, II) + 附加流水 + 保护延迟
+有发出时的计算时间 = (发出数 − 1) × 发出间隔 + 首结果</pre>
+<p>权重写口必须为正。输入、输出与 PSUM 带宽填 0 表示理想供给，对应传输仍计入流量。首向量在输入和索引预取、PSUM 读取都完成后发出。双缓冲此时允许下一块写入。共享口一旦开始权重突发，部分和写回必须等到它结束。单槽在计算完成后才允许重写，若有待写 PSUM 且共享写口，部分和先行。末块没有虚构的下一次预取。</p>
+<p>默认 M=5 共 16 块。理想双槽为 <code>L + 15 × max(L,C) + C</code>。A 为 16 + 15×40 + 40 = 656 拍，B 为 32 + 15×32 + 20 = 532 拍。任务级保护恢复和额外等待在末尾另计。它们只代表净增加量，具体发生位置需要原始波形。</p>
+<h3>零向量与保护</h3>
+<p>每组前 floor(M × 全零向量百分比) 行全为零。门控保留发出节奏，降低活动量。压紧每 16 个向量扫描一拍，保留每个向量 1 位索引并跳过全零行，仍产生完整逻辑输出。不能将元素零比例直接当作全零向量比例。</p>
+<p>SECDED 每 8 B 权重加 1 B 保护。SECDED 与残数路径在宏模型中均按首结果增加 1 拍，激活保护时才计修复拍。存储预算包含单槽或双槽权重和多 K 块的 PSUM 状态，不包括外部活动缓存、输入输出队列或整机内存。</p>
+</section>
+<section id="search">
+<h2>05　反例扫描、Pareto 与反推</h2>
+<p>「查看反例」根据当前主要的可疑瓶颈选择变量。你也可以扫描 M/K/N、时钟、II、写口、PSUM 端口、OS 窗口、净等待、稀疏比例和存储预算。每次最多 2,000 点。更改范围后点击「开始扫描」，选择具体点可载入宏实验室。</p>
+<p>反转按相邻的可行非持平样点判断，中间可以有持平点。不可行点会打断区间。步长大于 1 时请缩短步长复扫局部区间。区间内未发现反转不能推出其他范围也不会反转。</p>
+<p>「Pareto 前沿」在固定方案的频率、端口和单价下枚举最多 4,096 种配置。只比较满足约束的候选。一个候选若所有目标都不差且至少一个更好，就支配另一个。可选择两目标显示，或勾选三目标同时比较时间、能量和面积。</p>
+<p>「PPA 反推」逐项给出满足时延和最低吞吐所需的频率、最大总拍数、最大 II、最低写入带宽，并按当前其他项不变反推面积余量、单位 MAC 能量等。各界限逐个改变一个条件，不能把所有边界同时套用。目标值为零表示不限。</p>
+<p>「波动分析」按两侧独立的频率浮动范围和 0 至指定上限的净新增等待，比较最早与最晚完成时间。区间重叠表示方向可能改变，不给出统计概率。</p>
+</section>
+<section id="ppa">
+<h2>06　把 PPA 数字放回它们的口径</h2>
+<pre>时间 ns = 总拍数 × 1000 / 频率 MHz
+B 持平频率 = A 频率 × B 总拍数 / A 总拍数
+有效 TOPS = 2 × M × K × N × 组数 / (时间 ns × 1000)
+有效 TOPS/W = 2 × 逻辑 MAC / 总能量 pJ</pre>
+<p>时钟按整数 kHz 交叉相乘比较，显示值有舍入。持平时任意一方多等一拍即落后。胜方允许的等待预算含恰好持平的情况。以默认输入为例，B 持平频率为 405.487805 MHz，固定 410 MHz 时允许 537.92 拍，538 拍就会反转。</p>
+<p>面积和能量均是可解释的单位成本模型。初始单价用于比较方法演示，不能用作真实工艺预测或论文实测。打开「高级配置 → 校准系数」按同工艺、精度、布局和负载修改。导出的快照会保留两侧各自的单价。</p>
+<table><thead><tr><th>估算项</th><th>采用的模型</th></tr></thead><tbody>
+<tr><td>存储与逻辑面积</td><td>存储位数乘单位面积。6T、8T、Latch 分别使用 1、8/6、2.5 的假设倍率。乘法逻辑与行列数、ceil(位宽 / II)、位宽成比例。归约树按列数、行数减一与扩展位宽计。寄存器按列数、累加位宽和流水级数计。</td></tr>
+<tr><td>外围面积</td><td>用固定面积和写口、输入、输出、部分和带宽、双槽及压紧开销的线性代理。实际布线、时钟树和侧向冗余需单独标定。计量单位为 µm²，除以 10⁶ 显示 mm²。</td></tr>
+<tr><td>乘加能量</td><td>活动 MAC × (位宽 / 8)² × 单价。压缩树系数 0.84，SECDED / 残数的保护倍率为 1.06 / 1.12，均为工程假设。活动数扣除门控或压紧跳过的全零行，不计尾块填充单元切换。</td></tr>
+<tr><td>传输与静态能量</td><td>各段字节数乘单价，OS 局部部分和的系数为 0.25，不计外部 PSUM 链路。时钟项按总拍数，静态能量为 mW × ns 得到 pJ。能量分摊包含单独的互连项。</td></tr>
+</tbody></table>
+</section>
+<section id="numeric">
+<h2>07　分清数值问题与排程问题</h2>
+<h3>整数位片</h3>
+<p>输入 X 与权重 W 长度相同，各可包含 1–4,096 项。两侧可分别设置有符号或无符号。高位先时对累加器移位并加上本位片点积。低位先时按位片偏移量加权。X 的最高有符号位片按补码解释，W 保持全宽。每拍可选回绕或饱和，最终右移支持最近偶数、向零和向下取整。</p>
+<p>自动位宽由当前精度、符号与长度的最坏乘积范围决定。点击「试算窄累加器」观察逐拍信息，或载入随机抽样中绝对误差最大的输入。INT4 额外覆盖 256 对标量组合。随机抽样不能替代所有向量的形式证明。</p>
+<h3>用一条轨迹查出写回发生偏差的位置</h3>
+<p>选择「整数位片」，重置后在「导入」中打开「整数对拍」示例。第 2 次写回（时钟 13）应为 −1，实际输入为 −5，差异在 bit 2。最后一次写回仍为 15。这个合成例子说明为什么只检查最终输出可能看不到中间的错误。</p>
+<ol>
+<li>直接输入 X、W，或导入带 <code>x,w</code> 两列的十进制向量 CSV。可选 lane 列从 0 开始连续排列。按当前位宽与符号检查，最多 4,096 对。</li>
+<li>检查位宽、每拍位数、输入顺序和溢出方式，再按「导出 RTL 激励」。解压可得到 $readmemh 兼容的 <code>input_x.memh</code>、<code>weight_w.memh</code>、<code>expected_acc.memh</code>、向量 CSV、golden.csv 和空白的 observed.csv。</li>
+<li>在现有 testbench 中采集每一次有效累加后的写回。按 step 从 1 起依次填入 <code>rtl_acc</code> 和可选的实际时钟拍 <code>cycle</code>。忽略停顿和无效周期。写回值取输出移位前的寄存器值。十进制按累加器符号解释，0x 和 0b 按完整补码解释。两种编码均不能超出寄存器实际位宽。</li>
+<li>把 observed.csv 拖回，按「载入对拍轨迹」。模板含刺激指纹，更换向量或参数时会提示不匹配。未带指纹的自制表须自己核对输入。X、Z 为未知，留空为未采集，缺测不能判为全量一致。单条轨迹最多 16 行，1 MB。</li>
+<li>保存快照会保存本次轨迹和文件指纹。复现包的 rtl 目录保留当时的激励与匹配的对拍表。整数位片是独立探针，宏实验室的总拍数和内部流水需另外核对。</li>
+</ol>
+<h3>映射核对</h3>
+<p>映射核对使用当前宏的几何和零向量设置，分别用 A、B 分块的有符号位平面乘加与直接点积对照。输入由种子与位置确定。同一矩阵坐标在任意分块下使用相同数值。逻辑 MAC 不超过 100 万且输出不超过 5 万时全量核对，较大任务抽取首尾、全零边界和随机位置。该过程只检查计算和索引，不执行你的 RTL。</p>
+<h3>浮点对齐</h3>
+<p>FP16、BF16、E4M3FN 和 E5M2 使用有限数、最近偶数、非正规数和饱和上限。比较输入量化前点积、量化后的双精度补偿求和与对齐输出。部分和的最终格式打包和每级加法器舍入尚未建模。</p>
+<p>默认向量中 2,048 与 −2,048 抵消后还应剩 4。共享精度较窄时，4 个小乘积都可能变成 0。试用两两分组或旁路高出 6 阶的乘积。旁路以组内非零乘积阶的下中位数为参照。抽样 NRMSE 为总平方误差除以参考平方和后开方。</p>
+<h3>故障注入</h3>
+<p>将权重依下标从低位起装入 64 位数据字，末尾补零。扩展汉明码使用 7 个位置校验位与 1 个总奇偶位。数据单错可纠正，双错阻断。读到另一个有效码字、计算部分和错误、数据与参考共因出错时，单纯存储纠错不能保护整条路径。</p>
+<p>程序同时独立比较原始错误输出的残数。差值为模数的倍数时会漏检。覆盖率只以本次逐个翻转权重数据位且改变输出的位置为分母，不能直接换算成器件失效率。</p>
+</section>
+<section id="input">
+<h2>08　数据导入与测量边界</h2>
+<p>只读取主动选择或拖进来的文件。UTF-8 文本可带 BOM，也可使用制表符分隔。单文件上限 64 MiB，VCD 文本上限 48 MiB。所有模板均可从导入面板下载。</p>
+<h3>配对记录</h3>
+<pre>case,a_cycles,a_mhz,b_cycles,b_mhz
+M5,656,500,532,410
+M5-B-wait,656,500,538,410
+M5-clock-unknown,656,500,532,</pre>
+<p>总拍数为正整数，频率以 MHz 输入，最多 3 位小数。缺少一侧频率时只反推该侧的持平频率。两侧都缺失时不能判断。普通配对表可选择一行并明确关联当前设计，80 行以内还可整表保存为独立参考。从复现包提取的 <code>paired.csv</code> 用 [DCIM_MODEL] 标识模型预测，只能作为参考。普通配对表不能从案例名推断几何，跨任务自动匹配请使用「安排验证」导出的测量表。</p>
+<h3>层表</h3>
+<pre>name,m,k,n,bits,groups,repeat
+卷积展开,196,288,64,8,1,1
+QKᵀ,32,64,128,8,4,1
+AV,32,128,64,8,4,1</pre>
+<p>每行独立冷启动，按重复次数汇总。groups 为独立组数，repeat 为整项任务重复次数。可选字段 bits、groups、repeat 默认为 8、1、1。默认继承当前方案、端口、累加设置及零向量比例，最多 500 层。批量求和不计层间权重缓存、数据重排和流水交叠。</p>
+<h3>时序文本</h3>
+<pre>Clock period : 2.439 ns
+Startpoint: mac_stage_q
+Endpoint: final_psum_d
+Path Group: clk
+Path Type: max
+slack (VIOLATED) -0.061 ns</pre>
+<p>示例按 1000 / (2.439 − (−0.061)) 得到 400 MHz。支持报告中的独立周期行、slack、WNS 和带单位的 Fmax。未找到周期时可以填写约束，或核对同名时钟两个上升沿时间差。报告有多条路径时逐条选择。保持路径、多周期、跨时钟和不同时钟约束的路径不能套用单周期反推。</p>
+<h3>RTL VCD</h3>
+<p>只读取标量，时钟需要明确的 0→1 变化。按开始和完成两个信号被采到的上升事件配对。二者都不选时采用整个文件首末时钟上升沿。默认含首不含尾。选择沿前采样可读取同一时间戳的全部变化发生前的值。沿后采样则取该时刻最终值。</p>
+<p>周期严格相同且 timescale 已知才转换为单一频率。多个并发启动、起止信号含 X/Z 或变周期记录只可作参考。观察到的回压、stall 及重合拍数仅作归因。超过 512 个边沿的明细只保留首尾各 256 个边沿，完整总数在截取前计算。上限为 60 万个上升沿。</p>
+<h3>BitCell Lab</h3>
+<p>支持 Schema 1 的结果包 ZIP 或 report.json，以及联合仿真精简 JSON。ZIP 只取一个 report.json，原始 deck、日志和 PDF 留在原项目。支持下列分析。</p>
+<table><thead><tr><th>分析</th><th>核对内容</th></tr></thead><tbody>
+<tr><td>joint</td><td>样本和用例分开计数，保留联合失败、求解错误、PVT、裕量和一个代表用例的采样波形。用例按失效、未知、通过的次序保留至多 512 条。长波形预览抽取至多 840 个点。</td></tr>
+<tr><td>boundary</td><td>按工艺角、温度、行号和指标查看双极性通过区间、未知点、非单调和覆盖间隔。</td></tr>
+<tr><td>retention</td><td>保存保持电压区间、扫描点及报告给出的 SNM。</td></tr>
+<tr><td>readtail</td><td>保留加权失效估计、未知样本、相对标准误和有效命中。零命中不代表零风险。</td></tr>
+<tr><td>transient / sa</td><td>瞬态操作的时间窗口和判定，以及 SA 不同失配样本的双极性输入阈值。</td></tr>
+</tbody></table>
+<p>位单元实验只能作为独立电路依据，缺少外设、电源、布线、负载或完整路径时不能替代宏级频率证据。</p>
+</section>
+<section id="papers">
+<h2>09　把文献工作点放到一起核对</h2>
+<p>默认提供公开书目，保留各出版版本的独立编号，可按作者、题名、关键词或 IEEE 编号搜索。按「导入本机索引」选择本人有权使用的 1.0 文献索引 JSON，在本次会话中查看工作点、版本和笔记。按「载入教学工作点」查看合成数据。示例不代表任何论文或芯片实测。</p>
+<p>保存整篇文献或一个工作点后，打开「引用对照」并排比较。电压、温度、频率、计数、精度、活动条件或证据种类不齐时会提示。缺失频率不从别的峰值补齐。「试用频率」只把该点的数值作为假设带回模型，不表示你的设计可以达到相同频率。</p>
+<p>索引仅在当前会话生效，按「返回公开书目」可以撤下。保存到实验的引用和工作点描述会留在本机和导出文件中。应用不会扫描目录或打开本机原文。只有主动点击 IEEE 链接才会请系统浏览器打开出处。</p>
+</section>
+<section id="review">
+<h2>10　复核需要什么条件</h2>
+<p>普通记录默认独立保存。开启关联后，工况名、任务几何、位宽、零处理和对应实现必须匹配。频率、额外等待、保护恢复拍数和单位成本不参与实现身份比较。时序报告可明确允许同一位宽和实现跨任务形状复用。验证组的回填只影响表内实验编号。</p>
+<p>复核只对保存之后的新证据触发。每条新证据单独与原快照比。单侧 VCD 使用该侧拍数和可用时钟，单侧时序只替换该侧频率，保留的假设会列出。配对 CSV 的空频率始终保留为空。标记已复核不会修改旧快照。</p>
+<p>「用复核值另开草稿」将测量总数与模型的差值计入任务末端净等待。负等待或超出上限时禁止应用，原始结果仍可对照。由于模型没有重构实际每个停顿位置，校准后的排程仍需结合真实波形解读。</p>
+<h3>对外评审和复现</h3>
+<ul>
+<li>单页 HTML 与 PDF 适合评审。超长来源和备注会摘录。Markdown 保留完整说明、精度、测量依据和分摊明细。</li>
+<li>复现 ZIP 可直接拖回程序，也可解压后导入 experiment.json。含校验表时会在载入前核对配置指纹。包内有两侧排程、分析表、数值探针和依据摘要。<code>recommended-tests.json</code> 保留单因素反例和对应的完整实现。超过 25,000 块时，单侧分块表只列首尾各 12,500 块。截取或未成功计算的项目会在 README.txt 列出。</li>
+<li>解压后可在该目录运行 <code>python -X utf8 -B replay.py</code>。脚本仅依赖 Python 3.10+ 标准库，独立核对文件指纹、两侧拍数、时间分摊、胜负、整数位片写回、舍入和 MEMH 内容。哈希用于识别变更，不能证明实验来源真实。</li>
+<li>原始 PDF 和波形文件不会整份复制进复现包。分享前请检查名称、设计参数、数值向量、工况和引用摘要的保密范围。</li>
+</ul>
+</section>
+<section id="backup">
+<h2>11　备份、恢复与兼容性</h2>
+<p>桌面版适用于 Windows x64，依赖系统 Microsoft Edge WebView2 Runtime 和 .NET Framework 4.8。双击运行不需要 Node、Python 或云账号。本机运行数据位于 <code>%LOCALAPPDATA%\DCIMCrossover</code>，工作区保存在其 Profile 的 IndexedDB 中。网页开发版使用独立地址的浏览器存储。</p>
+<p>草稿会随输入自动保存。重置宏参数不删除已存实验。在「设置与帮助 → 本地数据」可备份全部实验或只导出草稿。当前版本允许最多 1,500 项历史实验、1,000 条测量来源、每个实验 12 条文献引用和 80 条测量来源。历史实验与来源压紧为 JSON 后合计限 50 MiB，为草稿与标记留出恢复空间。请定期备份。</p>
+<p>需要只读恢复时，退出程序后双击「只读恢复.cmd」或用 <code>--safe</code> 启动。此模式载入初始参数且不自动写回，在设置里可导出原数据副本。正常退出再双击主程序即可恢复常规模式。</p>
+<p>恢复时按编号合并，相同记录去重。同编号内容冲突会拒绝合并。可以选择保留当前草稿。重装、清除用户数据或迁移机器前，要保留独立备份和原始测量文件。存储被阻止或另一窗口覆盖时会显示警告，请先导出副本。</p>
+</section>
+<section id="keys">
+<h2>12　快捷键与常见问题</h2>
+<table><tbody>
+<tr><th>快捷键</th><th>用途</th></tr>
+<tr><td>Ctrl + S / O / P</td><td>保存快照 / 导入 / 打开评审导出</td></tr>
+<tr><td>Alt + 1 至 5</td><td>切换五个主工作页</td></tr>
+<tr><td>F1 / Esc</td><td>打开帮助 / 收起对话框或参数抽屉</td></tr>
+<tr><td>← → / Home / End</td><td>焦点在时序轨道时按当前时钟逐拍移动或跳到首尾</td></tr></tbody></table>
+<p>窄窗口会折叠参数栏，点击右上方滑杆图标可以打开。输入框出现红框表示范围或精度无效，失焦后恢复上一个有效值。无法运行的数组或卷积配置会显示修正提示。宏排程上限为 10¹² MAC 和 9×10¹² 拍。</p>
+<p>如果时延胜负与直觉不符，请先逐项核对起止事件、两侧时钟、首向量延迟、回压重叠和额外等待。排程反映给定模型。实际时钟需要 STA，读写能力需要对应电路实验，面积和功耗需要独立标定。</p>
+</section>
+<footer>临界点 · DCIM Lab 1.0.0　/　dcim-slot-1　/　本地中文版</footer>
+</main></body></html>

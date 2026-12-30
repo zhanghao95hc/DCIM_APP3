@@ -1,0 +1,29 @@
+.drop-zone{white-space:normal;border:1px dashed #678077;display:flex;flex-direction:column;gap:12px;padding:22px 14px;background:var(--field);color:var(--b)}
+.drop-zone.over{border-color:var(--b);background:#19352f}
+.example-list>div{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--edge);justify-content:space-between}
+.example-list small{display:block;margin-top:3px}
+.example-list .actions{flex-shrink:0}
+.source-line{padding:9px 13px;background:var(--field);border:1px solid var(--edge);border-radius:6px;color:var(--muted);word-break:break-all;font-size:.92rem}
+.source-line strong{color:var(--text)}
+.source-line code{display:block;font-size:.86rem;margin-top:4px}
+.source-body h3{overflow-wrap:anywhere}.source-body .line small{overflow-wrap:anywhere}
+.source-body>.values{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.source-body>.values dt{flex-shrink:1;overflow-wrap:anywhere}
+.source-body>.values dd{flex-shrink:1}.source-body .table-slice .data td{max-width:340px;white-space:normal;overflow-wrap:anywhere}
+.source-body .table-slice .data td:first-child{min-width:86px}
+.wave{background:#11181e;padding:12px 14px;border-radius:5px}
+.wave text{fill:var(--muted);font-size:12px}
+.wave input{padding:0;min-height:17px}
+.wave .actions{font-size:.88rem}
+.back{margin-right:auto}
+.manual-period{max-width:10em}
+.records .lib-list{padding-bottom:var(--gap)}
+.records .paper-select{overflow-wrap:anywhere;gap:5px}
+.records .paper-select strong{font-size:1.09rem}
+.records .paper-select small{max-width:100%}
+.records-body .empty{max-width:520px;margin:6% auto}
+.records-body .memo,.memo{background:var(--field);border-left:3px solid var(--ctrl);padding:10px 16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.records .panel>.actions button{white-space:normal;text-align:left}
+.verdict{justify-content:flex-start;gap:20px;font-size:1.15rem}
+.records .data th,.records .data td,.source-body .data th,.source-body .data td{padding-inline:9px}
+@media(max-width:750px){.source-body>.values{grid-template-columns:1fr}.example-list .actions{gap:4px}.example-list .actions .ghost{display:none}}

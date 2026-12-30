@@ -1,0 +1,86 @@
+.scan-pane{gap:14px}
+.scan-form,.field-inline,.scan-form label,.legend-line,.legend-line span{display:flex;align-items:center;gap:12px}
+.scan-form{gap:clamp(15px,1.64vw,26px);flex-wrap:wrap}
+.scan-form .select{width:clamp(152px,12.4vw,207px)}
+.scan-form input{width:clamp(72px,6.1vw,102px)}
+.scan-form .primary{padding-inline:1.45rem}
+.analysis-plot{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,19%);padding:14px 20px;gap:20px}
+.legend-line{gap:clamp(16px,2.6vw,42px);flex-wrap:wrap}
+.legend-line span{font-size:.94rem;gap:9px;max-width:18em;overflow:hidden;white-space:nowrap}
+.chart-body{min-width:0}
+.chart-aside{padding:0 0 0 clamp(17px,1.6vw,28px);border-left:1px solid #7c898f;display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:0;overflow-wrap:anywhere}
+.chart-aside strong{font-size:clamp(24px,2.24vw,38px);color:var(--b);line-height:1.24}
+.chart-aside hr{margin:4px 0;border-color:var(--ctrl)}
+.chart-aside .ghost{justify-content:flex-start;white-space:normal;text-align:left;padding-left:0}
+.chart-aside .take{margin-top:auto;margin-bottom:6px}
+.chart{position:relative;min-width:0}
+.chart svg{display:block;touch-action:pan-y;cursor:crosshair}
+.chart .axis{stroke:#a3b1bc}
+.chart .gridline{stroke:#33404a;stroke-dasharray:3 6}
+.chart text{font-size:13px;fill:#c8d3dc;user-select:none}
+.chart .chart-a{color:var(--a)}
+.chart .chart-b{color:var(--b)}
+.chart .chart-third{color:#c9b0ff}
+.chart .chart-weak{color:#677b8c}
+.chart .chart-bad{color:var(--amber);opacity:.65}
+.chart text.tip-label{fill:currentColor}
+.scan-data th,.scan-data td{text-align:center;border-right:1px solid var(--soft)}
+.scan-data tr:last-child td{border-bottom:0}
+.scan-data th:last-child,.scan-data td:last-child{border-right:0}
+.scan-data th{padding-block:3px;font-weight:600}
+.scan-data td{padding-block:2px;line-height:1.32;font-size:.92rem}
+.scan-data button{line-height:1.25;font-size:.94rem}
+.scan-data .text-link{padding-block:0}
+.scan-data td .text-link{padding:0;min-height:19px}
+.result-panel{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.result-panel>.line{padding-inline:6px}
+.result-panel .table-wrap{border:1px solid var(--edge);border-radius:4px}
+.result-panel .table-wrap,.explore-table{max-height:64vh}
+.limits{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pager button{min-height:27px;font-size:.89rem;padding:1px 9px}
+.actions label{display:inline-flex;align-items:center;gap:6px}
+input[type=checkbox]{min-height:unset;accent-color:var(--b);width:17px;height:17px;cursor:pointer}
+.actions label input[type=checkbox]{margin:0}
+.bounds .limits{margin-top:12px}
+.bounds summary{color:var(--muted);font-weight:500}
+.bounds summary::before{content:"+";font-size:18px;color:var(--b)}
+.bounds[open] summary::before{content:"−"}
+.inverse{grid-template-columns:1.2fr 1fr;align-items:start}
+.file-pick{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:var(--btn-h);padding:4px 12px;border:1px solid var(--ctrl);border-radius:5px;cursor:pointer;white-space:nowrap}
+.file-pick:hover,.file-pick:focus-within{border-color:var(--b);background:#232d34}
+.file-pick input{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.batch-input{line-height:1.6;font-family:Consolas,"Microsoft YaHei UI",monospace}
+@media(max-height:880px) and (min-width:981px){
+  .analysis-plot{padding:10px 15px}.scan-pane{gap:10px}
+  .scan-data td{padding-block:2px}.scan-data th{padding-block:2px}
+  .result-panel{padding:9px 12px}
+}
+@media(max-width:1180px){
+  .scan-form{gap:12px}.scan-form label{gap:6px}.analysis-plot{padding-inline:14px;gap:12px}
+  .limits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .inverse{grid-template-columns:1fr}
+}
+@media(max-width:1000px){
+  .analysis-plot{grid-template-columns:minmax(0,1fr)}
+  .chart-aside{border:0;border-top:1px solid var(--edge);padding-inline:0;padding-top:10px;flex-direction:row;align-items:center;gap:10px 16px;flex-wrap:wrap}
+  .chart-aside hr{display:none}
+  .chart-aside strong{font-size:20px}.chart-aside .take{margin:0 0 0 auto}
+  .chart text{font-size:12px}
+}
+@media(max-width:680px){
+  .scan-form{gap:9px 12px}
+  .scan-form input{width:65px}
+  .scan-form .field-inline{width:100%}
+  .scan-form .field-inline>.select{flex:1}
+  .legend-line{gap:8px 13px}.legend-line h2{width:100%}
+  .chart-aside .take{flex:1}
+  .limits{gap:10px}
+  .panel.analysis-plot{padding:10px}
+  .result-panel{padding:9px}
+  .scan-data th,.scan-data td{padding-inline:8px}
+  .scan-data th:first-child,.scan-data td:first-child{position:sticky;left:0;background:var(--surface)}
+  .scan-data th:first-child{z-index:4}
+  .scan-data td:last-child{position:sticky;right:0;background:var(--surface)}
+  .scan-data th:last-child{position:sticky;right:0;background:var(--surface)}
+  .chart-aside .ghost{font-size:13px}
+}
